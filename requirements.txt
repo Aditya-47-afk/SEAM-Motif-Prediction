@@ -1,0 +1,7 @@
+torch
+torch-geometric
+networkx
+gensim
+scikit-learn
+tqdm
+numpy
